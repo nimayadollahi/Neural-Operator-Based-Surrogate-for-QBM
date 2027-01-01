@@ -8,7 +8,7 @@ Open [`QBM.ipynb`](QBM.ipynb) to explore:
 
 - Enumeration of spin configurations and construction of Ising energies.
 - Transverse-field Hamiltonians and thermal density matrices.
-- Classical Boltzmann machine (BM), bounded QBM (bQBM), and exact QBM training.
+- Classical Boltzmann machine (BM), bQBM, and exact QBM training.
 - KL divergence, energy trajectories, and multi-seed comparisons.
 - Parameter scans over system size and transverse-field strength.
 
